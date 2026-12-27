@@ -1,16 +1,17 @@
 Source: ev3dev-bluez-config
 Section: embedded
-Priority: extra
+Priority: optional
 Maintainer: David Lechner <david@lechnology.com>
-Build-Depends: debhelper (>= 9), config-package-dev (>= 5.0), bluez (>= 5.0)
-Standards-Version: 3.9.5
-Homepage: http://www.ev3dev.org
-Vcs-Git: git://github.com/ev3dev/ev3dev-bluez-config.git
+Build-Depends: debhelper-compat (= 13), config-package-dev (>= 5.0), bluez (>= 5.0)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://www.ev3dev.org
+Vcs-Git: https://github.com/ev3dev/ev3dev-bluez-config.git
 Vcs-Browser: https://github.com/ev3dev/ev3dev-bluez-config
 
 Package: ev3dev-bluez-config
 Architecture: all
-Depends: ${shlibs:Depends}, ${misc:Depends}, bluez (>= 5.0)
+Depends: ${misc:Depends}, bluez (>= 5.0)
 Provides: ${diverted-files}
 Conflicts: ${diverted-files}
 Description: ev3dev-specific configuration files for bluez
