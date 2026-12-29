@@ -6,6 +6,8 @@ It changes these settings in `/etc/bluetooth/main.conf`:
 
 * The device class is set to "computer".
 * The device ID is the USB ID of the LEGO MINDSTORMS EV3.
+* Only ConnMan turns Bluetooth on (`AutoEnable=false`). If BlueZ does it, too, ConnMan
+  can lose the networks of paired devices.
 
 The changes are in [debian/transform](debian/transform). They are made to Debian's
 file when the package is built, so build the package again for each new Debian
