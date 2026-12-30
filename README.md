@@ -10,6 +10,9 @@ It changes these settings in `/etc/bluetooth/main.conf`:
   can lose the networks of paired devices.
 * The EV3 answers faster when a paired device connects (`FastConnectable = true`).
 
-The changes are in [debian/transform](debian/transform). They are made to Debian's
-file when the package is built, so build the package again for each new Debian
-release.
+Bluetooth audio is turned off in [debian/10-ev3dev.conf](debian/10-ev3dev.conf),
+which also says how to turn it on.
+
+The changes to the settings are in [debian/transform](debian/transform). They are made
+to Debian's file when the package is built, so build the package again for each new
+Debian release.
